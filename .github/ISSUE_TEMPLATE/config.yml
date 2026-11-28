@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security reporting instructions
+    url: "https://github.com/thanakijwanavit/villa-product-sdk/blob/dev/SECURITY.md"
+    about: Read how to ask the maintainer for a private channel. Do not disclose details in an issue.

@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible issue without private data
+title: "Bug: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version and environment type
+      description: Examples are local, development, or released package. Do not include private addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use sample data and remove credentials and personal details from all artifacts.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected vs. actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Proposed regression check
+      description: Say what fails today and what should pass after the change.

@@ -1,6 +1,20 @@
 # villaProductSdk
 
+Python clients for reading and writing Villa product data through existing AWS services.
 
+## Branches: where to work
+
+Development trunk: `dev`
+
+- Base each change on the current development trunk. Open a task branch using `docs/<topic> or fix/<topic>` and target the development trunk with your PR unless the maintainer documents an exception.
+- Branch and environment mapping: `dev` is the maintained SDK branch and the source for reviewed PyPI releases. `master` is the historical GitHub default and hosts the GitHub intake templates, not SDK changes. `integration/closed-beads` is staging, not a PR target or a release source. No app is deployed from this repo. See [Releasing to PyPI](docs/RELEASE.md).
+- Release and deployment branches are not development bases. Verify the target branch and environment before you open a PR or deploy.
+
+## Tools and knowledge
+
+Gortex is the standard code-graph tool for this SDK. Use the [Villa-only setup guide](docs/wiki/how-to/use-gortex.md) to navigate code. Builds and checks do not require Gortex.
+
+The [project wiki](docs/wiki/index.md) is the knowledge base. Read the relevant pages before editing and update them in the same pull request. Start with [onboarding](docs/START-HERE.md), [CONTRIBUTING](CONTRIBUTING.md) and the [architecture map](docs/architecture/index.md).
 
 ## Install
 

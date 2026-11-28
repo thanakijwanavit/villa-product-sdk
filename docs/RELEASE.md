@@ -17,9 +17,11 @@ them). Commit the bump.
 
 ## 2. Test locally
 
-Run the tests before any release. Today these are the notebook tests (`make test`, i.e.
-`nbdev_test_nbs`). They call the **dev** Lambdas, so run them only with dev AWS credentials, never
-production ones. Use the offline unit tests instead once they exist (vps-l7s).
+Start with the [offline tests and release-guard instructions](../CONTRIBUTING.md#checks-that-walk-files-or-use-the-repository-root).
+The offline import and fixture tests do not exercise deployed AWS interfaces.
+The legacy notebook tests (`make test`) use real **dev** Lambdas. Run them only
+with approved dev access, never production access. Record the checks that cover
+the changes going into the release.
 
 ## 3. Build and check: the dry run
 
