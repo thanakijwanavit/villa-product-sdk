@@ -1,0 +1,24 @@
+name: Design change
+description: Propose a wireframe-first UI change
+title: "Design: "
+body:
+  - type: textarea
+    id: user_need
+    attributes:
+      label: User outcome and scope
+    validations:
+      required: true
+  - type: textarea
+    id: wireframe
+    attributes:
+      label: Wireframe, alternatives and design-system references
+      description: Link drafts. Cover states, responsiveness, styles, accessibility and tweak-bar impact.
+    validations:
+      required: true
+  - type: textarea
+    id: approval
+    attributes:
+      label: Owner decision and verification plan
+      description: Name the design owner and record approval before implementation. Plan 1440 and 390 px evidence.
+    validations:
+      required: true
