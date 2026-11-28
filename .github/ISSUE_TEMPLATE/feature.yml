@@ -1,0 +1,25 @@
+name: Feature request
+description: Propose a user or operator outcome
+title: "Feature: "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome and motivation
+      description: Who needs the change and what should they be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope, alternatives and dependencies
+      description: Include non-goals, a relevant area, and any choice worth deciding first.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and proposed verification
+      description: Describe the observations or test commands that would prove the outcome.
+    validations:
+      required: true

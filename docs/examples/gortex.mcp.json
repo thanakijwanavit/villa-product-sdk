@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gortex": {
+      "type": "stdio",
+      "command": "${HOME}/.local/state/gortex-villa/gortex-villa",
+      "args": ["mcp", "--proxy", "--tools", "nav", "--tools-mode", "hide"]
+    }
+  }
+}

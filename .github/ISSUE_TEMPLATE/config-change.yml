@@ -1,0 +1,25 @@
+name: Configuration change
+description: Propose a change to build, integration, or environment configuration
+title: "Config: "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal and affected environment types
+      description: Use names such as local, development, or release. Never include private addresses or credential values.
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Configuration contract and impact
+      description: Report setting names, expected behavior, dependencies and whether migration or approval is needed.
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: Verification and rollback
+      description: Describe the expected effect, the exact local or release check, and how to restore the previous state.
+    validations:
+      required: true
